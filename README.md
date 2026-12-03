@@ -36,7 +36,7 @@ I’m currently focused on continuous professional growth, technical mastery, an
 ### 🏛️ Stoic Wisdom
 *"Control your perceptions. Direct your actions rightly. Willingly accept what's outside your control." — Marcus Aurelius*
 <!-- STOIC_QUOTE_START -->
-> "It never ceases to amaze me: we all love ourselves more than other people, but care more about their opinions than our own." — Marcus Aurelius
+> "For a man to be proud and high conceited, that he is not proud and high conceited, is of all kind of pride and presumption, the most intolerable." — Marcus Aurelius
 <!-- STOIC_QUOTE_END -->
 ---
 
