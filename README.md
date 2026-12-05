@@ -36,7 +36,7 @@ I’m currently focused on continuous professional growth, technical mastery, an
 ### 🏛️ Stoic Wisdom
 *"Control your perceptions. Direct your actions rightly. Willingly accept what's outside your control." — Marcus Aurelius*
 <!-- STOIC_QUOTE_START -->
-> "Wait for it patiently—annihilation or metamorphosis." — Marcus Aurelius
+> "Remember, nothing belongs to you but your flesh and blood—and nothing else is under your control." — Marcus Aurelius
 <!-- STOIC_QUOTE_END -->
 ---
 
