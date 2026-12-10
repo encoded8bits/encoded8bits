@@ -36,7 +36,7 @@ I’m currently focused on continuous professional growth, technical mastery, an
 ### 🏛️ Stoic Wisdom
 *"Control your perceptions. Direct your actions rightly. Willingly accept what's outside your control." — Marcus Aurelius*
 <!-- STOIC_QUOTE_START -->
-> "Men exist for the sake of one another. Teach them then or bear with them." — Marcus Aurelius
+> "For if we could be satisfied with anything, we should have been satisfied long ago." — Seneca
 <!-- STOIC_QUOTE_END -->
 ---
 
